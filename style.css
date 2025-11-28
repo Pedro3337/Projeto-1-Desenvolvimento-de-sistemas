@@ -1,0 +1,135 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    color: antiquewhite;
+}
+
+#image-alfa {
+    width: 50px;
+}
+
+#foto-projeto{
+    width: 400px;
+}
+
+header{
+    box-shadow: 0 0 20px rgba(0,0,0,.2);
+    display: flex;
+    background-color: #4a90e2;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+nav:hover {
+    color: antiquewhite;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#foto-projeto {
+    border-radius: 15px;
+}
+
+#box-projeto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20;
+    max-width: 600px;
+    box-shadow: 0 0 70px rgba(0,0,0,.2);
+    border-radius: 15px;
+    padding: 20px;
+    background-color: rgb(11, 31, 74);
+}
+
+#box-proje p{
+    font-size: 30px;
+} 
+
+body {
+    background: linear-gradient(135deg, #4a90e2, #8e44ad);
+    min-height: 100vh;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: rgba(0, 0,0,.2);
+    font-size: 14px;
+}
+
+#foto-int {
+    width: 250px;
+    border-radius: 10px;
+}
+
+#pedro {
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#box-integrantes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 60px;
+    margin-top: 20px;
+}
+
+.integrantes{
+    text-align: center;
+}
+
+#gustavo {
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#kevin {
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+}
+#matheus {
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#isac {
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#joao {
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#samuel {
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+}
